@@ -235,3 +235,17 @@ npm run build
 ![image-20250815225706250](README.assets/image-20250815225706250.png)
 
 ![image-20250815225747264](README.assets/image-20250815225747264.png)
+
+
+
+## 注意事项
+
+如果项目部署上线需要需要满足以下条件**（需要使用HTTPS 协议）**：
+
+- 一份网页清单，填好正确的字段（`manifest.json`）
+- 网站的协议必须是安全的（即使用 HTTPS 协议）
+- 一个在设备上代表应用的图标（有 192x192 和 512x512 的图标）
+- 一个注册好的 Service Worker，可以让应用离线工作（这仅对于安卓设备上的 Chrome 浏览器是必需的）
+
+参考文档：https://developer.mozilla.org/zh-CN/docs/Web/Progressive_web_apps/Tutorials/js13kGames/Installable_PWAs
+
